@@ -9,6 +9,20 @@ weight: 130
 
 - Brownlee, Jason. [*How New Species Form*](https://jasonbrownlee.me/HowNewSpeciesForm/). Earlier book on biological speciation. Its [bibliography](https://jasonbrownlee.me/HowNewSpeciesForm/bibliography/) is the starting source index for the catalog.
 
+## Reviewed Sources
+
+### Coyne and Orr (2004) {#coyne-orr-2004}
+
+Coyne, Jerry A., and H. Allen Orr. 2004. *Speciation*. Sinauer Associates, Sunderland, Massachusetts. [ISBN: 9780878930890](https://books.google.com/books/about/Speciation.html?id=q4Z9QgAACAAJ). Chapter 3 (allopatric and parapatric speciation; pp. 85–87 consulted for geographic isolation).
+
+### Grant and Grant (2009) {#grant-grant-2009}
+
+Grant, Peter R., and B. Rosemary Grant. 2009. [The secondary contact phase of allopatric speciation in Darwin's finches](https://doi.org/10.1073/pnas.0911761106). *Proceedings of the National Academy of Sciences*, 106(48), 20141–20148.
+
+### Whitley et al. (1999) {#whitley-rana-heckendorn-1999}
+
+Whitley, Darrell, Soraya Rana, and Robert B. Heckendorn. 1999. [The island model genetic algorithm: On separability, population size and convergence](https://hrcak.srce.hr/150198). *Journal of Computing and Information Technology*, 7(1), 33–47.
+
 ## Candidate Reading
 
 These are initial literature leads drawn from the earlier book's bibliography. The original publications have yet to be reviewed for this catalog. During chapter refinement, confirm bibliographic details, add DOI or publisher links, and cite only claims supported by the material actually inspected.
@@ -21,7 +35,6 @@ These are initial literature leads drawn from the earlier book's bibliography. T
 - Doebeli and Dieckmann (2005). Adaptive dynamics and speciation. *Journal of Evolutionary Biology*, 18, 1194–1200.
 - Feder et al. (1994). Study of host fidelity in apple maggot flies. *PNAS*, 91, 7990–7994.
 - Filchak, Roethele, and Feder (2000). Study of natural selection and divergence in apple maggot flies. *Nature*, 407, 739–742.
-- Grant and Grant (2009). Study of secondary contact in Darwin's finches. *PNAS*, 106, 20141–20148.
 - Lamichhaney et al. (2018). Study of hybrid speciation in Darwin's finches. *Science*, 359, 224–228.
 - Losos et al. (1998). Study of replicated adaptive radiations of island lizards. *Science*, 279, 2115–2118.
 - Moen and Morlon (2014). Review of slowing diversification. *Trends in Ecology & Evolution*, 29, 190–197.
