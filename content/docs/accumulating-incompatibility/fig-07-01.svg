@@ -1,1 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" role="img" aria-labelledby="title desc"><title id="title">Accumulating Incompatibility</title><desc id="desc">Two viable substitutions may produce an incompatible combination after recombination.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#546579"/></marker></defs><rect width="800" height="340" rx="12" fill="#ffffff"/><g font-family="Arial, Helvetica, sans-serif"><rect x="320" y="36" width="160" height="50" rx="10" fill="#edf2f6" stroke="#546579" stroke-width="2"/><text x="400.0" y="66.0" font-size="18" fill="#546579" text-anchor="middle" font-weight="bold">ab</text><rect x="100" y="137" width="160" height="50" rx="10" fill="#edf2f6" stroke="#2676a8" stroke-width="2"/><text x="180.0" y="167.0" font-size="18" fill="#2676a8" text-anchor="middle" font-weight="bold">Ab</text><rect x="540" y="137" width="160" height="50" rx="10" fill="#edf2f6" stroke="#c66c35" stroke-width="2"/><text x="620.0" y="167.0" font-size="18" fill="#c66c35" text-anchor="middle" font-weight="bold">aB</text><line x1="345" y1="86" x2="190" y2="135" stroke="#546579" stroke-width="2.6" marker-end="url(#arrow)"/><line x1="455" y1="86" x2="610" y2="135" stroke="#546579" stroke-width="2.6" marker-end="url(#arrow)"/><line x1="250" y1="187" x2="325" y2="244" stroke="#546579" stroke-width="2.6" marker-end="url(#arrow)"/><line x1="550" y1="187" x2="475" y2="244" stroke="#546579" stroke-width="2.6" marker-end="url(#arrow)"/><rect x="310" y="246" width="180" height="52" rx="10" fill="#edf2f6" stroke="#b84e4e" stroke-width="2"/><text x="400.0" y="277.0" font-size="18" fill="#b84e4e" text-anchor="middle" font-weight="bold">AB: low viability</text><text x="180" y="123" font-size="18" fill="#25384b" text-anchor="middle" font-weight="normal">Viable</text><text x="620" y="123" font-size="18" fill="#25384b" text-anchor="middle" font-weight="normal">Viable</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="360" viewBox="0 0 800 360" role="img" aria-labelledby="title desc">
+  <title id="title">A two-locus incompatibility under uniform crossover</title>
+  <desc id="desc">Ancestor 00 has score zero. Independent changes yield 10 and 01, each with score 0.5. Uniform crossover between these parents produces 00, 10, 01, and 11 with equal probability. The combined derived alleles 11 have score minus 0.5 because of a negative interaction.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#546579"/>
+    </marker>
+  </defs>
+  <rect width="800" height="360" rx="12" fill="#fff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#25384b" text-anchor="middle">
+    <text x="400" y="26" font-size="18" font-weight="bold">Independent improvements can conflict</text>
+    <rect x="323" y="39" width="154" height="53" rx="8" fill="#edf2f6" stroke="#546579" stroke-width="1.5"/>
+    <text x="400" y="60" font-size="16" font-weight="bold">Ancestor 00</text>
+    <text x="400" y="80" font-size="15">Score 0</text>
+
+    <g stroke="#546579" stroke-width="2" fill="none" marker-end="url(#arrow)">
+      <path d="M353 92L217 131"/>
+      <path d="M447 92L583 131"/>
+    </g>
+    <text x="229" y="110" font-size="14">Change locus 1</text>
+    <text x="571" y="110" font-size="14">Change locus 2</text>
+    <rect x="98" y="134" width="206" height="58" rx="8" fill="#edf5fa" stroke="#2676a8" stroke-width="2"/>
+    <rect x="496" y="134" width="206" height="58" rx="8" fill="#fdf2e9" stroke="#c66c35" stroke-width="2"/>
+    <text x="201" y="157" font-size="17" font-weight="bold" fill="#2676a8">Population P: 10</text>
+    <text x="201" y="178" font-size="15">Score +0.5</text>
+    <text x="599" y="157" font-size="17" font-weight="bold" fill="#a85424">Population Q: 01</text>
+    <text x="599" y="178" font-size="15">Score +0.5</text>
+
+    <g stroke="#546579" stroke-width="2" fill="none" marker-end="url(#arrow)">
+      <path d="M201 192V208H393"/>
+      <path d="M599 192V208H407"/>
+      <path d="M400 211V227"/>
+    </g>
+    <text x="400" y="246" font-size="16" font-weight="bold">Uniform crossover (25% each)</text>
+    <g>
+      <rect x="20" y="261" width="177" height="68" rx="8" fill="#edf2f6" stroke="#aab7c5"/>
+      <rect x="214" y="261" width="177" height="68" rx="8" fill="#edf5fa" stroke="#2676a8"/>
+      <rect x="409" y="261" width="177" height="68" rx="8" fill="#fdf2e9" stroke="#c66c35"/>
+      <rect x="603" y="261" width="177" height="68" rx="8" fill="#fceeee" stroke="#b84e4e" stroke-width="2"/>
+      <g font-size="18" font-weight="bold">
+        <text x="108.5" y="282">00</text>
+        <text x="302.5" y="282" fill="#2676a8">10</text>
+        <text x="497.5" y="282" fill="#a85424">01</text>
+        <text x="691.5" y="282" fill="#b03c3c">11</text>
+      </g>
+      <g font-size="15">
+        <text x="108.5" y="303">Score 0</text>
+        <text x="302.5" y="303">Score +0.5</text>
+        <text x="497.5" y="303">Score +0.5</text>
+        <text x="691.5" y="303">Score −0.5</text>
+      </g>
+      <g font-size="12">
+        <text x="108.5" y="320">Ancestral</text>
+        <text x="302.5" y="320">Parental</text>
+        <text x="497.5" y="320">Parental</text>
+        <text x="691.5" y="320" fill="#b03c3c">Negative interaction</text>
+      </g>
+    </g>
+    <text x="400" y="349" font-size="14">The evaluator penalizes allele combinations, not cross-population mating.</text>
+  </g>
+</svg>

@@ -71,11 +71,22 @@ Otto, Sarah P., Maria R. Servedio, and Scott L. Nuismer. 2008. [Frequency-depend
 
 Schneider, K. A., and R. Bürger. 2006. [Does competitive divergence occur if assortative mating is costly?](https://doi.org/10.1111/j.1420-9101.2005.01001.x). *Journal of Evolutionary Biology*, 19(2), 570–588.
 
+### Orr (1995) {#orr-1995}
+
+Orr, H. Allen. 1995. [The population genetics of speciation: The evolution of hybrid incompatibilities](https://doi.org/10.1093/genetics/139.4.1805). *Genetics*, 139(4), 1805–1813.
+
+### Brideau et al. (2006) {#brideau-et-al-2006}
+
+Brideau, Nicholas J., Heather A. Flores, Jun Wang, Shamoni Maheshwari, Xu Wang, and Daniel A. Barbash. 2006. [Two Dobzhansky–Muller genes interact to cause hybrid lethality in Drosophila](https://doi.org/10.1126/science.1133953). *Science*, 314(5803), 1292–1295.
+
+### Matute et al. (2010) {#matute-et-al-2010}
+
+Matute, Daniel R., Ian A. Butler, David A. Turissini, and Jerry A. Coyne. 2010. [A test of the snowball theory for the rate of evolution of hybrid incompatibilities](https://doi.org/10.1126/science.1193440). *Science*, 329(5998), 1518–1521.
+
 ## Candidate Reading
 
 These are initial literature leads drawn from the earlier book's bibliography. The original publications have yet to be reviewed for this catalog. During chapter refinement, confirm bibliographic details, add DOI or publisher links, and cite only claims supported by the material actually inspected.
 
-- Brideau et al. (2006). Study of interacting genes and hybrid lethality in *Drosophila*. *Science*, 314, 1292–1295.
 - Butlin and Smadja (2018). Review of coupling, reinforcement, and speciation. *American Naturalist*, 191, 155–172.
 - Doebeli and Dieckmann (2005). Adaptive dynamics and speciation. *Journal of Evolutionary Biology*, 18, 1194–1200.
 - Lamichhaney et al. (2018). Study of hybrid speciation in Darwin's finches. *Science*, 359, 224–228.
