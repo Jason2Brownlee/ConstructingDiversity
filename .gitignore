@@ -1,11 +1,14 @@
-*.zip
-.DS_Store
-/public/
-/resources/
+# gitignore
+
+# hugo
+public/
+resources/_gen/
 .hugo_build.lock
-/NEXT.md
-/.base.json
-/followups.md
-__pycache__/
-/build/out
-/dev/
+
+# mac
+.DS_Store
+
+# dev
+dev/
+# artifacts
+build/
