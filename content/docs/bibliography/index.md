@@ -35,15 +35,25 @@ Feder, Jeffrey L., Susan B. Opp, Brian Wlazlo, Katherine Reynolds, Wesley Go, an
 
 Filchak, Kenneth E., Joseph B. Roethele, and Jeffrey L. Feder. 2000. [Natural selection and sympatric divergence in the apple maggot *Rhagoletis pomonella*](https://doi.org/10.1038/35037578). *Nature*, 407, 739–742.
 
+### Geritz et al. (1998) {#geritz-et-al-1998}
+
+Geritz, S. A. H., É. Kisdi, G. Meszéna, and J. A. J. Metz. 1998. [Evolutionarily singular strategies and the adaptive growth and branching of the evolutionary tree](https://doi.org/10.1023/A:1006554906681). *Evolutionary Ecology*, 12, 35–57. The supplied version consulted was the 1996 IIASA Working Paper WP-96-114 ([working paper](https://pure.iiasa.ac.at/id/eprint/4913/)), particularly the introduction and section on dimorphisms near a singular strategy and evolutionary branching.
+
+### Dieckmann and Doebeli (1999) {#dieckmann-doebeli-1999}
+
+Dieckmann, Ulf, and Michael Doebeli. 1999. [On the origin of species by sympatric speciation](https://doi.org/10.1038/22521). *Nature*, 400, 354–357. The supplied version consulted was IIASA Interim Report IR-99-013 (July 1999), particularly the asexual and sexual models, Figs. 1 and 3, and Methods.
+
+### Bolnick (2004) {#bolnick-2004}
+
+Bolnick, Daniel I. 2004. [Can intraspecific competition drive disruptive selection? An experimental test in natural populations of sticklebacks](https://doi.org/10.1111/j.0014-3820.2004.tb01683.x). *Evolution*, 58(3), 608–618.
+
 ## Candidate Reading
 
 These are initial literature leads drawn from the earlier book's bibliography. The original publications have yet to be reviewed for this catalog. During chapter refinement, confirm bibliographic details, add DOI or publisher links, and cite only claims supported by the material actually inspected.
 
-- Bolnick (2004). Study of competition and disruptive selection in sticklebacks. *Evolution*, 58, 608–618.
 - Boughman (2001). Study of divergent sexual selection and reproductive isolation in sticklebacks. *Nature*, 411, 944–948.
 - Brideau et al. (2006). Study of interacting genes and hybrid lethality in *Drosophila*. *Science*, 314, 1292–1295.
 - Butlin and Smadja (2018). Review of coupling, reinforcement, and speciation. *American Naturalist*, 191, 155–172.
-- Dieckmann and Doebeli (1999). Model of sympatric speciation. *Nature*, 400, 354–357.
 - Doebeli and Dieckmann (2005). Adaptive dynamics and speciation. *Journal of Evolutionary Biology*, 18, 1194–1200.
 - Lamichhaney et al. (2018). Study of hybrid speciation in Darwin's finches. *Science*, 359, 224–228.
 - Losos et al. (1998). Study of replicated adaptive radiations of island lizards. *Science*, 279, 2115–2118.
