@@ -36,3 +36,7 @@ Does crossing distant lineages create capabilities that independent mutation rar
 ## Further Reading
 
 Starting points for a focused biological literature review (hybrid origin and persistence): Lamichhaney et al. (2018); Schumer et al. (2014). See the [bibliography]({{< relref "/docs/bibliography" >}}) for the source list. The computational procedure is a proposed abstraction.
+
+- Rieseberg, L. H., et al. (2003). [Major ecological transitions in wild sunflowers facilitated by hybridization](https://doi.org/10.1126/science.1086949). *Science*, 301(5637), 1211–1216.
+- Lamichhaney, S., et al. (2018). [Rapid hybrid speciation in Darwin's finches](https://doi.org/10.1126/science.aao4593). *Science*, 359(6372), 224–228.
+- Schumer, M., Rosenthal, G. G., and Andolfatto, P. (2014). [How common is homoploid hybrid speciation?](https://doi.org/10.1111/evo.12399). *Evolution*, 68(6), 1553–1560.

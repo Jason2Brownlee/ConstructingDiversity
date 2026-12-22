@@ -36,3 +36,7 @@ Can branching arise from one ancestor on a unimodal resource profile? Sweep the 
 ## Further Reading
 
 Starting points for a focused biological literature review (disruptive selection and adaptive dynamics): Bolnick (2004); Dieckmann and Doebeli (1999); Doebeli and Dieckmann (2005). See the [bibliography]({{< relref "/docs/bibliography" >}}) for the source list. The computational procedure is a proposed abstraction.
+
+- Dieckmann, U., and Doebeli, M. (1999). [On the origin of species by sympatric speciation](https://doi.org/10.1038/22521). *Nature*, 400, 354–357.
+- Geritz, S. A. H., Kisdi, É., Meszéna, G., and Metz, J. A. J. (1998). [Evolutionarily singular strategies and the adaptive growth and branching of the evolutionary tree](https://doi.org/10.1023/A:1006554906681). *Evolutionary Ecology*, 12, 35–57.
+- Bolnick, D. I. (2004). [Can intraspecific competition drive disruptive selection? An experimental test in natural populations of sticklebacks](https://doi.org/10.1111/j.0014-3820.2004.tb01683.x). *Evolution*, 58(3), 608–618.

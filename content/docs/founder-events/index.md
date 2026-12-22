@@ -36,3 +36,7 @@ Do bottlenecks improve exploration at equal budgets? Compare with equally sized 
 ## Further Reading
 
 Starting points for a focused biological literature review (founder effects and island colonization): Grant and Grant (2009); seek a dedicated founder-effect review. See the [bibliography]({{< relref "/docs/bibliography" >}}) for the source list. The computational procedure is a proposed abstraction.
+
+- Mayr, E. (1954). [Change of genetic environment and evolution](https://www.blackwellpublishing.com/ridley/classictexts/mayr.asp). In J. Huxley, A. C. Hardy, and E. B. Ford (eds.), *Evolution as a Process*, pp. 157–180. Allen & Unwin.
+- Barton, N. H., and Charlesworth, B. (1984). [Genetic revolutions, founder effects, and speciation](https://doi.org/10.1146/annurev.es.15.110184.001025). *Annual Review of Ecology and Systematics*, 15, 133–164.
+- Rundle, H. D., Mooers, A. Ø., and Whitlock, M. C. (1998). [Single founder-flush events and the evolution of reproductive isolation](https://doi.org/10.1111/j.1558-5646.1998.tb02263.x). *Evolution*, 52(6), 1850–1855.

@@ -36,3 +36,7 @@ Which parameter regimes produce coexistence, extinction, or cycling? Compare wit
 ## Further Reading
 
 Starting points for a focused biological literature review (frequency-dependent selection): Doebeli and Dieckmann (2005); seek a dedicated empirical frequency-dependence paper. See the [bibliography]({{< relref "/docs/bibliography" >}}) for the source list. The computational procedure is a proposed abstraction.
+
+- Ayala, F. J., and Campbell, C. A. (1974). [Frequency-dependent selection](https://doi.org/10.1146/annurev.es.05.110174.000555). *Annual Review of Ecology and Systematics*, 5, 115–138.
+- Fitzpatrick, M. J., Feder, E., Rowe, L., and Sokolowski, M. B. (2007). [Maintaining a behaviour polymorphism by frequency-dependent selection on a single gene](https://doi.org/10.1038/nature05764). *Nature*, 447, 210–212.
+- Sinervo, B., and Lively, C. M. (1996). [The rock–paper–scissors game and the evolution of alternative male strategies](https://doi.org/10.1038/380240a0). *Nature*, 380, 240–243.

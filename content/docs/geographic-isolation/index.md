@@ -35,3 +35,7 @@ How much divergence survives renewed contact? Compare isolated groups with a sin
 ## Further Reading
 
 Starting points for a focused biological literature review (separation and secondary contact): Grant and Grant (2009). See the [bibliography]({{< relref "/docs/bibliography" >}}) for the source list. The computational procedure is a proposed abstraction.
+
+- Coyne, J. A., and Orr, H. A. (2004). *Speciation*. Sinauer Associates. [ISBN: 9780878930890](https://books.google.com/books/about/Speciation.html?id=q4Z9QgAACAAJ).
+- Grant, P. R., and Grant, B. R. (2009). [The secondary contact phase of allopatric speciation in Darwin's finches](https://doi.org/10.1073/pnas.0911761106). *Proceedings of the National Academy of Sciences*, 106(48), 20141–20148.
+- Whitley, D., Rana, S., and Heckendorn, R. B. (1999). [The island model genetic algorithm: On separability, population size and convergence](https://hrcak.srce.hr/150198). *Journal of Computing and Information Technology*, 7(1), 33–47.

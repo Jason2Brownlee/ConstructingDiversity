@@ -35,3 +35,7 @@ Do specialists replace generalists, and can both specialist types coexist? Compa
 ## Further Reading
 
 Starting points for a focused biological literature review (host-associated divergence): Filchak et al. (2000); Feder et al. (1994). See the [bibliography]({{< relref "/docs/bibliography" >}}) for the source list. The computational procedure is a proposed abstraction.
+
+- Nosil, P. (2012). [*Ecological Speciation*](https://doi.org/10.1093/acprof:osobl/9780199587100.001.0001). Oxford University Press.
+- Filchak, K. E., Roethele, J. B., and Feder, J. L. (2000). [Natural selection and sympatric divergence in the apple maggot Rhagoletis pomonella](https://doi.org/10.1038/35037578). *Nature*, 407, 739–742.
+- Feder, J. L., et al. (1994). [Host fidelity is an effective premating barrier between sympatric races of the apple maggot fly](https://doi.org/10.1073/pnas.91.17.7990). *Proceedings of the National Academy of Sciences*, 91(17), 7990–7994.

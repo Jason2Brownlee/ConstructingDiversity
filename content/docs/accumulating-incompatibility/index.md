@@ -36,3 +36,8 @@ Can complex solution dependencies create barriers to recombination without assig
 ## Further Reading
 
 Starting points for a focused biological literature review (epistatic reproductive incompatibility): Brideau et al. (2006). See the [bibliography]({{< relref "/docs/bibliography" >}}) for the source list. The computational procedure is a proposed abstraction.
+
+
+- Orr, H. A. (1995). [The population genetics of speciation: The evolution of hybrid incompatibilities](https://doi.org/10.1093/genetics/139.4.1805). *Genetics*, 139(4), 1805–1813.
+- Brideau, N. J., et al. (2006). [Two Dobzhansky–Muller genes interact to cause hybrid lethality in Drosophila](https://doi.org/10.1126/science.1133953). *Science*, 314(5803), 1292–1295.
+- Matute, D. R., Butler, I. A., Turissini, D. A., and Coyne, J. A. (2010). [A test of the snowball theory for the rate of evolution of hybrid incompatibilities](https://doi.org/10.1126/science.1193440). *Science*, 329(5998), 1518–1521.

@@ -36,3 +36,7 @@ Does activity increase the number of independently usable opportunities? Compare
 ## Further Reading
 
 Starting points for a focused biological literature review (ecological opportunity and environmental modification): Wellborn and Langerhans (2015); seek a dedicated niche-construction review. See the [bibliography]({{< relref "/docs/bibliography" >}}) for the source list. The computational procedure is a proposed abstraction.
+
+- Odling-Smee, F. J., Laland, K. N., and Feldman, M. W. (2003). [*Niche Construction: The Neglected Process in Evolution*](https://press.princeton.edu/books/paperback/9780691044378/niche-construction). Princeton University Press.
+- Rosenzweig, R. F., Sharp, R. R., Treves, D. S., and Adams, J. (1994). [Microbial evolution in a simple unstructured environment: Genetic differentiation in Escherichia coli](https://doi.org/10.1093/genetics/137.4.903). *Genetics*, 137(4), 903–917.
+- San Roman, M., and Wagner, A. (2018). [An enormous potential for niche construction through bacterial cross-feeding in a homogeneous environment](https://doi.org/10.1371/journal.pcbi.1006340). *PLoS Computational Biology*, 14(7), e1006340.

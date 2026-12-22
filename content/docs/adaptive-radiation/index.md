@@ -36,3 +36,7 @@ Does diversification continue once the initial opportunities have been exploited
 ## Further Reading
 
 Starting points for a focused biological literature review (adaptive radiation and opportunity): Losos et al. (1998); Wellborn and Langerhans (2015); Moen and Morlon (2014). See the [bibliography]({{< relref "/docs/bibliography" >}}) for the source list. The computational procedure is a proposed abstraction.
+
+- Wellborn, G. A., and Langerhans, R. B. (2015). [Ecological opportunity and the adaptive diversification of lineages](https://doi.org/10.1002/ece3.1347). *Ecology and Evolution*, 5(1), 176–195.
+- Moen, D., and Morlon, H. (2014). [Why does diversification slow down?](https://doi.org/10.1016/j.tree.2014.01.010). *Trends in Ecology & Evolution*, 29(4), 190–197.
+- Loeuille, N., and Loreau, M. (2005). [Evolutionary emergence of size-structured food webs](https://doi.org/10.1073/pnas.0408424102). *Proceedings of the National Academy of Sciences*, 102(16), 5761–5766.
