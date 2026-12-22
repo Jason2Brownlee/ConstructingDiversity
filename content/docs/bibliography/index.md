@@ -59,11 +59,22 @@ Fitzpatrick, Mark J., Elah Feder, Locke Rowe, and Marla B. Sokolowski. 2007. [Ma
 
 Sinervo, B., and C. M. Lively. 1996. [The rock–paper–scissors game and the evolution of alternative male strategies](https://doi.org/10.1038/380240a0). *Nature*, 380, 240–243.
 
+### Boughman (2001) {#boughman-2001}
+
+Boughman, Janette Wenrick. 2001. [Divergent sexual selection enhances reproductive isolation in sticklebacks](https://doi.org/10.1038/35082064). *Nature*, 411, 944–948.
+
+### Otto et al. (2008) {#otto-servedio-nuismer-2008}
+
+Otto, Sarah P., Maria R. Servedio, and Scott L. Nuismer. 2008. [Frequency-dependent selection and the evolution of assortative mating](https://doi.org/10.1534/genetics.107.084418). *Genetics*, 179(4), 2091–2112.
+
+### Schneider and Bürger (2006) {#schneider-burger-2006}
+
+Schneider, K. A., and R. Bürger. 2006. [Does competitive divergence occur if assortative mating is costly?](https://doi.org/10.1111/j.1420-9101.2005.01001.x). *Journal of Evolutionary Biology*, 19(2), 570–588.
+
 ## Candidate Reading
 
 These are initial literature leads drawn from the earlier book's bibliography. The original publications have yet to be reviewed for this catalog. During chapter refinement, confirm bibliographic details, add DOI or publisher links, and cite only claims supported by the material actually inspected.
 
-- Boughman (2001). Study of divergent sexual selection and reproductive isolation in sticklebacks. *Nature*, 411, 944–948.
 - Brideau et al. (2006). Study of interacting genes and hybrid lethality in *Drosophila*. *Science*, 314, 1292–1295.
 - Butlin and Smadja (2018). Review of coupling, reinforcement, and speciation. *American Naturalist*, 191, 155–172.
 - Doebeli and Dieckmann (2005). Adaptive dynamics and speciation. *Journal of Evolutionary Biology*, 18, 1194–1200.

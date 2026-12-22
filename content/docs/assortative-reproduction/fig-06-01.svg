@@ -1,1 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" role="img" aria-labelledby="title desc"><title id="title">Assortative Reproduction</title><desc id="desc">Preference-dependent mating can reduce exchange between phenotypic groups.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#546579"/></marker></defs><rect width="800" height="340" rx="12" fill="#ffffff"/><g font-family="Arial, Helvetica, sans-serif"><circle cx="165" cy="105" r="17" fill="#2676a8" stroke="white" stroke-width="1.4"/><circle cx="330" cy="105" r="17" fill="#2676a8" stroke="white" stroke-width="1.4"/><line x1="188" y1="105" x2="307" y2="105" stroke="#2676a8" stroke-width="4"/><line x1="354" y1="105" x2="565" y2="105" stroke="#2676a8" stroke-width="2.6" marker-end="url(#arrow)"/><circle cx="597" cy="93.5" r="9" fill="#2676a8" stroke="white" stroke-width="1.4"/><circle cx="620" cy="93.5" r="9" fill="#2676a8" stroke="white" stroke-width="1.4"/><circle cx="643" cy="93.5" r="9" fill="#2676a8" stroke="white" stroke-width="1.4"/><circle cx="597" cy="116.5" r="9" fill="#2676a8" stroke="white" stroke-width="1.4"/><circle cx="620" cy="116.5" r="9" fill="#2676a8" stroke="white" stroke-width="1.4"/><circle cx="643" cy="116.5" r="9" fill="#2676a8" stroke="white" stroke-width="1.4"/><circle cx="165" cy="230" r="17" fill="#c66c35" stroke="white" stroke-width="1.4"/><circle cx="330" cy="230" r="17" fill="#c66c35" stroke="white" stroke-width="1.4"/><line x1="188" y1="230" x2="307" y2="230" stroke="#c66c35" stroke-width="4"/><line x1="354" y1="230" x2="565" y2="230" stroke="#c66c35" stroke-width="2.6" marker-end="url(#arrow)"/><circle cx="597" cy="218.5" r="9" fill="#c66c35" stroke="white" stroke-width="1.4"/><circle cx="620" cy="218.5" r="9" fill="#c66c35" stroke="white" stroke-width="1.4"/><circle cx="643" cy="218.5" r="9" fill="#c66c35" stroke="white" stroke-width="1.4"/><circle cx="597" cy="241.5" r="9" fill="#c66c35" stroke="white" stroke-width="1.4"/><circle cx="620" cy="241.5" r="9" fill="#c66c35" stroke="white" stroke-width="1.4"/><circle cx="643" cy="241.5" r="9" fill="#c66c35" stroke="white" stroke-width="1.4"/><line x1="165" y1="129" x2="330" y2="207" stroke="#546579" stroke-width="2.6" stroke-dasharray="7 6"/><line x1="330" y1="129" x2="165" y2="207" stroke="#546579" stroke-width="2.6" stroke-dasharray="7 6"/><text x="245" y="50" font-size="18" fill="#25384b" text-anchor="middle" font-weight="normal">Accepted pairs</text><text x="405" y="169" font-size="16" fill="#25384b" text-anchor="middle" font-weight="normal">Rare or rejected</text><text x="620" y="50" font-size="18" fill="#25384b" text-anchor="middle" font-weight="normal">Offspring</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="338" viewBox="0 0 800 338" role="img" aria-labelledby="title desc">
+  <title id="title">Assortative reproduction with finite mate search</title>
+  <desc id="desc">With preference strength one, two AA parents mate with certainty and produce AA offspring. AA and BB parents mate with probability exp(-4) and produce AB if accepted. Rejection consumes an encounter. After K failed encounters the offspring opportunity is lost.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#546579"/>
+    </marker>
+  </defs>
+  <rect width="800" height="338" rx="12" fill="#fff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#25384b">
+    <text x="400" y="27" font-size="18" font-weight="bold" text-anchor="middle">Example encounters in one shared population</text>
+    <text x="400" y="50" font-size="15" text-anchor="middle">Both parents have preference strength a = 1</text>
+    <text x="126" y="83" font-size="16" font-weight="bold" text-anchor="middle">Candidate pair</text>
+    <text x="365" y="83" font-size="16" font-weight="bold" text-anchor="middle">Acceptance</text>
+    <text x="639" y="83" font-size="16" font-weight="bold" text-anchor="middle">If accepted</text>
+    <rect x="20" y="95" width="760" height="68" rx="8" fill="#f4f7fa" stroke="#d5dfe8"/>
+    <rect x="20" y="174" width="760" height="68" rx="8" fill="#f4f7fa" stroke="#d5dfe8"/>
+    <g text-anchor="middle" font-size="15" font-weight="bold">
+      <circle cx="77" cy="129" r="22" fill="#2676a8"/>
+      <circle cx="175" cy="129" r="22" fill="#2676a8"/>
+      <text x="77" y="134" fill="#fff">AA</text>
+      <text x="175" y="134" fill="#fff">AA</text>
+      <text x="126" y="134" font-size="18">+</text>
+      <circle cx="77" cy="208" r="22" fill="#2676a8"/>
+      <circle cx="175" cy="208" r="22" fill="#c66c35"/>
+      <text x="77" y="213" fill="#fff">AA</text>
+      <text x="175" y="213" fill="#fff">BB</text>
+      <text x="126" y="213" font-size="18">+</text>
+    </g>
+    <g font-size="16" text-anchor="middle">
+      <text x="365" y="124" font-weight="bold">1 (certain)</text>
+      <text x="365" y="145" font-size="14">Same phenotype</text>
+      <text x="365" y="203" font-weight="bold">exp(−4) ≈ 0.018</text>
+      <text x="365" y="224" font-size="14">Different phenotypes</text>
+      <text x="639" y="155" font-size="13">One offspring</text>
+      <text x="639" y="234" font-size="13">One offspring</text>
+    </g>
+    <g stroke="#546579" stroke-width="2" fill="none" marker-end="url(#arrow)">
+      <path d="M205 129H279"/>
+      <path d="M454 129H590"/>
+      <path d="M205 208H279"/>
+      <path d="M454 208H590"/>
+      <path d="M365 243V263"/>
+    </g>
+    <g font-size="15" text-anchor="middle" font-weight="bold" fill="#fff">
+      <circle cx="639" cy="121" r="20" fill="#2676a8"/>
+      <text x="639" y="126">AA</text>
+      <circle cx="639" cy="200" r="20" fill="#8165ab"/>
+      <text x="639" y="205">AB</text>
+    </g>
+    <rect x="20" y="268" width="760" height="54" rx="8" fill="#fff" stroke="#aab7c5" stroke-width="1.5"/>
+    <text x="400" y="289" font-size="16" font-weight="bold" text-anchor="middle">If rejected: consume one encounter</text>
+    <text x="400" y="310" font-size="15" text-anchor="middle">Try another candidate; after K rejections, produce no offspring.</text>
+  </g>
+</svg>
