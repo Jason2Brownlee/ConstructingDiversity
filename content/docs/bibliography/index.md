@@ -23,6 +23,18 @@ Grant, Peter R., and B. Rosemary Grant. 2009. [The secondary contact phase of al
 
 Whitley, Darrell, Soraya Rana, and Robert B. Heckendorn. 1999. [The island model genetic algorithm: On separability, population size and convergence](https://hrcak.srce.hr/150198). *Journal of Computing and Information Technology*, 7(1), 33–47.
 
+### Nosil (2012) {#nosil-2012}
+
+Nosil, Patrik. 2012. [*Ecological Speciation*](https://doi.org/10.1093/acprof:osobl/9780199587100.001.0001). Oxford University Press, Oxford. Sections 1.2 (pp. 6–9) and 6.5 (p. 155) consulted for ecological specialization.
+
+### Feder et al. (1994) {#feder-opp-1994}
+
+Feder, Jeffrey L., Susan B. Opp, Brian Wlazlo, Katherine Reynolds, Wesley Go, and Steve Spisak. 1994. [Host fidelity is an effective premating barrier between sympatric races of the apple maggot fly](https://doi.org/10.1073/pnas.91.17.7990). *Proceedings of the National Academy of Sciences*, 91(17), 7990–7994.
+
+### Filchak et al. (2000) {#filchak-roethele-feder-2000}
+
+Filchak, Kenneth E., Joseph B. Roethele, and Jeffrey L. Feder. 2000. [Natural selection and sympatric divergence in the apple maggot *Rhagoletis pomonella*](https://doi.org/10.1038/35037578). *Nature*, 407, 739–742.
+
 ## Candidate Reading
 
 These are initial literature leads drawn from the earlier book's bibliography. The original publications have yet to be reviewed for this catalog. During chapter refinement, confirm bibliographic details, add DOI or publisher links, and cite only claims supported by the material actually inspected.
@@ -33,8 +45,6 @@ These are initial literature leads drawn from the earlier book's bibliography. T
 - Butlin and Smadja (2018). Review of coupling, reinforcement, and speciation. *American Naturalist*, 191, 155–172.
 - Dieckmann and Doebeli (1999). Model of sympatric speciation. *Nature*, 400, 354–357.
 - Doebeli and Dieckmann (2005). Adaptive dynamics and speciation. *Journal of Evolutionary Biology*, 18, 1194–1200.
-- Feder et al. (1994). Study of host fidelity in apple maggot flies. *PNAS*, 91, 7990–7994.
-- Filchak, Roethele, and Feder (2000). Study of natural selection and divergence in apple maggot flies. *Nature*, 407, 739–742.
 - Lamichhaney et al. (2018). Study of hybrid speciation in Darwin's finches. *Science*, 359, 224–228.
 - Losos et al. (1998). Study of replicated adaptive radiations of island lizards. *Science*, 279, 2115–2118.
 - Moen and Morlon (2014). Review of slowing diversification. *Trends in Ecology & Evolution*, 29, 190–197.

@@ -1,1 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" role="img" aria-labelledby="title desc"><title id="title">Ecological Specialization</title><desc id="desc">Conflicting performance curves support alternative specialists when selection operates locally.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#546579"/></marker></defs><rect width="800" height="340" rx="12" fill="#ffffff"/><g font-family="Arial, Helvetica, sans-serif"><line x1="110" y1="252" x2="690" y2="252" stroke="#546579" stroke-width="2.6" marker-end="url(#arrow)"/><line x1="110" y1="252" x2="110" y2="79" stroke="#546579" stroke-width="2.6" marker-end="url(#arrow)"/><text x="400.0" y="282" font-size="16" fill="#25384b" text-anchor="middle" font-weight="normal">Inherited trait</text><text x="95" y="70" font-size="16" fill="#25384b" text-anchor="start" font-weight="normal">Performance</text><path d="M110 230 C160 218 190 80 270 80 S410 225 690 230" stroke="#2676a8" stroke-width="4" fill="none"/><path d="M110 230 C390 225 450 80 530 80 S650 218 690 230" stroke="#c66c35" stroke-width="4" fill="none"/><circle cx="270" cy="80" r="8" fill="#2676a8" stroke="white" stroke-width="1.4"/><circle cx="530" cy="80" r="8" fill="#c66c35" stroke="white" stroke-width="1.4"/><text x="265" y="58" font-size="17" fill="#2676a8" text-anchor="middle" font-weight="normal">Task A</text><text x="535" y="58" font-size="17" fill="#c66c35" text-anchor="middle" font-weight="normal">Task B</text><text x="400" y="195" font-size="17" fill="#25384b" text-anchor="middle" font-weight="normal">Trade-off</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" role="img" aria-labelledby="title desc">
+  <title id="title">Opposed task performances and finite resource sharing</title>
+  <desc id="desc">Left: the task A performance curve decreases from one to zero, while the task B curve increases from zero to one as trait x increases. Both reach 0.75 at x equals zero. Right: in an illustrative population of 200, 150 individuals choose A and 50 choose B. Each task supplies 100 units, so those on A receive two thirds of a unit per individual and those on B receive one unit each, leaving 50 unused units on B.</desc>
+  <rect width="800" height="340" fill="#fff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#25384b">
+    <g font-size="19" font-weight="bold" text-anchor="middle">
+      <text x="199" y="29">Opposed performances</text>
+      <text x="595" y="29">Finite resources</text>
+    </g>
+    <g font-size="15" text-anchor="middle">
+      <text x="199" y="50">Task performance at d = 1</text>
+      <text x="595" y="50">Example: N = 200</text>
+    </g>
+
+    <line x1="399" y1="65" x2="399" y2="318" stroke="#d9dfe4" stroke-width="1.5"/>
+
+    <!-- f_A = 1-t^2, f_B = 1-(1-t)^2, where t=(x+1)/2. -->
+    <g stroke="#d9dfe4" stroke-width="1">
+      <path d="M67 90H353 M67 130H353 M67 170H353"/>
+      <line x1="210" y1="90" x2="210" y2="250" stroke-dasharray="4 4"/>
+    </g>
+    <path d="M67 90V250H353" fill="none" stroke="#546579" stroke-width="2"/>
+    <g font-size="14" text-anchor="end">
+      <text x="57" y="95">1.0</text>
+      <text x="57" y="135">0.75</text>
+      <text x="57" y="175">0.5</text>
+      <text x="57" y="255">0.0</text>
+    </g>
+    <g font-size="15" text-anchor="middle">
+      <text x="67" y="270">-1</text>
+      <text x="210" y="270">0</text>
+      <text x="353" y="270">1</text>
+      <text x="210" y="295">Inherited trait x</text>
+    </g>
+    <path d="M67 90 Q210 90 353 250" fill="none" stroke="#2676a8" stroke-width="3.5"/>
+    <path d="M67 250 Q210 90 353 90" fill="none" stroke="#c6752d" stroke-width="3.5" stroke-dasharray="8 4"/>
+    <circle cx="210" cy="130" r="4.5" fill="#546579" stroke="#fff" stroke-width="1.5"/>
+    <text x="82" y="81" font-size="16" font-weight="bold" fill="#2676a8">Task A</text>
+    <text x="338" y="81" font-size="16" font-weight="bold" text-anchor="end" fill="#a85415">Task B</text>
+    <g font-size="15" text-anchor="middle">
+      <text x="82" y="318">A specialist</text>
+      <text x="210" y="318">Generalist</text>
+      <text x="338" y="318">B specialist</text>
+    </g>
+
+    <g>
+      <text x="430" y="81" font-size="17" font-weight="bold" fill="#2676a8">Task A</text>
+      <text x="763" y="81" font-size="15" text-anchor="end">150 individuals</text>
+      <rect x="430" y="92" width="333" height="26" rx="4" fill="#f3f6f8" stroke="#a4afbc"/>
+      <rect x="430" y="92" width="333" height="26" rx="4" fill="#2676a8"/>
+      <text x="596.5" y="110" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">100 of 100 units used</text>
+      <text x="430" y="143" font-size="15">Resource per individual: 100 / 150 = 2/3</text>
+      <text x="430" y="166" font-size="15" font-weight="bold">Payoff: (2/3) × performance</text>
+    </g>
+
+    <g>
+      <text x="430" y="208" font-size="17" font-weight="bold" fill="#a85415">Task B</text>
+      <text x="763" y="208" font-size="15" text-anchor="end">50 individuals</text>
+      <rect x="430" y="219" width="333" height="26" rx="4" fill="#f3f6f8" stroke="#a4afbc"/>
+      <path d="M434 219H596.5V245H434Q430 245 430 241V223Q430 219 434 219Z" fill="#c6752d"/>
+      <text x="513.25" y="237" font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">50 used</text>
+      <text x="679.75" y="237" font-size="15" text-anchor="middle">50 unused</text>
+      <text x="430" y="270" font-size="15">Resource per individual: min(1, 100 / 50) = 1</text>
+      <text x="430" y="293" font-size="15" font-weight="bold">Payoff: 1 × performance</text>
+    </g>
+    <text x="596.5" y="318" font-size="15" text-anchor="middle">Unused resources expire.</text>
+  </g>
+</svg>
