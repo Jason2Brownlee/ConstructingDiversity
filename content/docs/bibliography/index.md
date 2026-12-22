@@ -47,6 +47,18 @@ Dieckmann, Ulf, and Michael Doebeli. 1999. [On the origin of species by sympatri
 
 Bolnick, Daniel I. 2004. [Can intraspecific competition drive disruptive selection? An experimental test in natural populations of sticklebacks](https://doi.org/10.1111/j.0014-3820.2004.tb01683.x). *Evolution*, 58(3), 608–618.
 
+### Ayala and Campbell (1974) {#ayala-campbell-1974}
+
+Ayala, Francisco J., and Cathryn A. Campbell. 1974. [Frequency-dependent selection](https://doi.org/10.1146/annurev.es.05.110174.000555). *Annual Review of Ecology and Systematics*, 5, 115–138. The introduction, population studies, and interspecific competition sections were consulted for rare-type advantage.
+
+### Fitzpatrick et al. (2007) {#fitzpatrick-et-al-2007}
+
+Fitzpatrick, Mark J., Elah Feder, Locke Rowe, and Marla B. Sokolowski. 2007. [Maintaining a behaviour polymorphism by frequency-dependent selection on a single gene](https://doi.org/10.1038/nature05764). *Nature*, 447, 210–212.
+
+### Sinervo and Lively (1996) {#sinervo-lively-1996}
+
+Sinervo, B., and C. M. Lively. 1996. [The rock–paper–scissors game and the evolution of alternative male strategies](https://doi.org/10.1038/380240a0). *Nature*, 380, 240–243.
+
 ## Candidate Reading
 
 These are initial literature leads drawn from the earlier book's bibliography. The original publications have yet to be reviewed for this catalog. During chapter refinement, confirm bibliographic details, add DOI or publisher links, and cite only claims supported by the material actually inspected.
@@ -63,7 +75,7 @@ These are initial literature leads drawn from the earlier book's bibliography. T
 
 ## Additional Reading to Find
 
-- Empirical negative frequency-dependent selection.
+- Field tests of long-term maintenance by negative frequency-dependent selection.
 - Founder effects and evidence for founder-event speciation.
 - Niche construction and ecological inheritance.
 - Related evolutionary computation methods, including island models, niching, quality diversity, and open-ended evolution.

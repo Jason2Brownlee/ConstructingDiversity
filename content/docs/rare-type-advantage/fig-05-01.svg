@@ -1,1 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" role="img" aria-labelledby="title desc"><title id="title">Rare-Type Advantage</title><desc id="desc">An illustrative rare-type advantage: payoff decreases with the frequency of the strategy.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#546579"/></marker></defs><rect width="800" height="340" rx="12" fill="#ffffff"/><g font-family="Arial, Helvetica, sans-serif"><line x1="110" y1="252" x2="690" y2="252" stroke="#546579" stroke-width="2.6" marker-end="url(#arrow)"/><line x1="110" y1="252" x2="110" y2="79" stroke="#546579" stroke-width="2.6" marker-end="url(#arrow)"/><text x="400.0" y="282" font-size="16" fill="#25384b" text-anchor="middle" font-weight="normal">Frequency of a strategy</text><text x="95" y="70" font-size="16" fill="#25384b" text-anchor="start" font-weight="normal">Relative payoff</text><line x1="130" y1="90" x2="650" y2="230" stroke="#2676a8" stroke-width="4"/><circle cx="180" cy="104" r="10" fill="#2676a8" stroke="white" stroke-width="1.4"/><circle cx="600" cy="217" r="10" fill="#c66c35" stroke="white" stroke-width="1.4"/><text x="275" y="70" font-size="17" fill="#2676a8" text-anchor="middle" font-weight="normal">Rare: higher payoff</text><text x="538" y="170" font-size="17" fill="#c66c35" text-anchor="middle" font-weight="normal">Common: lower payoff</text><text x="110" y="274" font-size="14" fill="#25384b" text-anchor="middle" font-weight="normal">0</text><text x="690" y="274" font-size="14" fill="#25384b" text-anchor="middle" font-weight="normal">1</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" role="img" aria-labelledby="title desc">
+  <title id="title">Restoring and cyclic frequency-dependent selection</title>
+  <desc id="desc">Left: reproductive weights for strategies A and B are calculated with baselines 1.2 and 1.0 and own-frequency penalty 0.4. Their lines intersect at frequency of A equal to 0.75. A has higher weight to the left; B has higher weight to the right. Right: arrows point from the winning strategy to its losing opponent: A beats B, B beats C, and C beats A.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#546579"/>
+    </marker>
+  </defs>
+  <rect width="800" height="340" fill="#fff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#25384b">
+    <g font-size="19" font-weight="bold" text-anchor="middle">
+      <text x="226" y="29">Restoring feedback</text>
+      <text x="616" y="29">Cyclic interactions</text>
+    </g>
+    <g font-size="15" text-anchor="middle">
+      <text x="226" y="51">Baselines: A = 1.2, B = 1.0; penalty = 0.4</text>
+      <text x="616" y="51">Each strategy defeats one opponent</text>
+    </g>
+    <line x1="438" y1="65" x2="438" y2="297" stroke="#d9dfe4" stroke-width="1.5"/>
+    <g fill="none" stroke="#d9dfe4" stroke-width="1">
+      <path d="M67 110H402 M67 150H402 M67 190H402 M67 230H402"/>
+    </g>
+    <path d="M67 90V250H402" fill="none" stroke="#546579" stroke-width="2"/>
+    <g font-size="14" text-anchor="end">
+      <text x="57" y="115">1.2</text>
+      <text x="57" y="155">1.0</text>
+      <text x="57" y="195">0.8</text>
+      <text x="57" y="235">0.6</text>
+    </g>
+    <text x="67" y="80" font-size="15">Reproductive weight</text>
+    <path d="M67 110L402 190" fill="none" stroke="#2676a8" stroke-width="3.5"/>
+    <path d="M67 230L402 150" fill="none" stroke="#c66c35" stroke-width="3.5" stroke-dasharray="8 5"/>
+    <text x="87" y="104" font-size="16" font-weight="bold" fill="#2676a8">A</text>
+    <text x="87" y="224" font-size="16" font-weight="bold" fill="#c66c35">B</text>
+    <line x1="318.25" y1="170" x2="318.25" y2="250" stroke="#546579" stroke-dasharray="4 4" stroke-width="1.5"/>
+    <circle cx="318.25" cy="170" r="5" fill="#25384b" stroke="white" stroke-width="1.25"/>
+    <path d="M283 123L314 164" fill="none" stroke="#546579" stroke-width="1.25"/>
+    <text x="280" y="115" font-size="15" text-anchor="middle">Equal weight</text>
+    <g font-size="14" text-anchor="middle">
+      <text x="67" y="269">0</text>
+      <text x="318.25" y="269" font-weight="bold">0.75</text>
+      <text x="402" y="269">1</text>
+      <text x="234" y="291" font-size="16">Frequency of A</text>
+      <text x="190" y="322" fill="#2676a8" font-weight="bold">A favored</text>
+      <text x="360" y="322" fill="#c66c35" font-weight="bold">B favored</text>
+    </g>
+    <g stroke="#546579" stroke-width="1.6" fill="none" marker-end="url(#arrow)">
+      <path d="M88 301H310"/>
+      <path d="M400 301H326"/>
+      <path d="M641 128L707 217"/>
+      <path d="M692 247H540"/>
+      <path d="M528 216L593 128"/>
+    </g>
+    <g stroke-width="2.5" text-anchor="middle" font-weight="bold" font-size="22">
+      <circle cx="617" cy="104" r="30" fill="#edf5fa" stroke="#2676a8"/>
+      <text x="617" y="112" fill="#2676a8">A</text>
+      <circle cx="723" cy="247" r="30" fill="#fcf0e7" stroke="#c66c35"/>
+      <text x="723" y="255" fill="#c66c35">B</text>
+      <circle cx="510" cy="247" r="30" fill="#eaf5ee" stroke="#46845e"/>
+      <text x="510" y="255" fill="#46845e">C</text>
+    </g>
+    <g font-size="15" text-anchor="middle">
+      <text x="689" y="165">beats</text>
+      <text x="547" y="165">beats</text>
+      <text x="617" y="238">beats</text>
+      <text x="616" y="294">No universally superior strategy</text>
+      <text x="616" y="320">Dominance may rotate</text>
+    </g>
+  </g>
+</svg>
