@@ -95,16 +95,26 @@ Barton, N. H., and B. Charlesworth. 1984. [Genetic revolutions, founder effects,
 
 Rundle, Howard D., Arne Ø. Mooers, and Michael C. Whitlock. 1998. [Single founder-flush events and the evolution of reproductive isolation](https://doi.org/10.1111/j.1558-5646.1998.tb02263.x). *Evolution*, 52(6), 1850–1855.
 
+### Rieseberg et al. (2003) {#rieseberg-et-al-2003}
+
+Rieseberg, Loren H., Olivier Raymond, David M. Rosenthal, Zhao Lai, Kevin Livingstone, Takuya Nakazato, Jennifer L. Durphy, Andrea E. Schwarzbach, Lisa A. Donovan, and Christian Lexer. 2003. [Major ecological transitions in wild sunflowers facilitated by hybridization](https://doi.org/10.1126/science.1086949). *Science*, 301(5637), 1211–1216.
+
+### Schumer et al. (2014) {#schumer-et-al-2014}
+
+Schumer, Molly, Gil G. Rosenthal, and Peter Andolfatto. 2014. [How common is homoploid hybrid speciation?](https://doi.org/10.1111/evo.12399). *Evolution*, 68(6), 1553–1560.
+
+### Lamichhaney et al. (2018) {#lamichhaney-et-al-2018}
+
+Lamichhaney, Sangeet, Fan Han, Matthew T. Webster, Leif Andersson, B. Rosemary Grant, and Peter R. Grant. 2018. [Rapid hybrid speciation in Darwin's finches](https://doi.org/10.1126/science.aao4593). *Science*, 359(6372), 224–228. The supplied first-release version (November 23, 2017), pp. 1–3, was consulted.
+
 ## Candidate Reading
 
 These are initial literature leads drawn from the earlier book's bibliography. The original publications have yet to be reviewed for this catalog. During chapter refinement, confirm bibliographic details, add DOI or publisher links, and cite only claims supported by the material actually inspected.
 
 - Butlin and Smadja (2018). Review of coupling, reinforcement, and speciation. *American Naturalist*, 191, 155–172.
 - Doebeli and Dieckmann (2005). Adaptive dynamics and speciation. *Journal of Evolutionary Biology*, 18, 1194–1200.
-- Lamichhaney et al. (2018). Study of hybrid speciation in Darwin's finches. *Science*, 359, 224–228.
 - Losos et al. (1998). Study of replicated adaptive radiations of island lizards. *Science*, 279, 2115–2118.
 - Moen and Morlon (2014). Review of slowing diversification. *Trends in Ecology & Evolution*, 29, 190–197.
-- Schumer, Rosenthal, and Andolfatto (2014). Review of homoploid hybrid speciation. *Evolution*, 68, 1553–1560.
 - Wellborn and Langerhans (2015). Ecological opportunity and diversification. *Ecology and Evolution*, 5, 176–195.
 
 ## Additional Reading to Find

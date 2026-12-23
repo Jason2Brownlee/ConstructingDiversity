@@ -1,1 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" role="img" aria-labelledby="title desc"><title id="title">Hybrid Innovation</title><desc id="desc">Complementary components from two lineages may combine into a viable new lineage.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#546579"/></marker></defs><rect width="800" height="340" rx="12" fill="#ffffff"/><g font-family="Arial, Helvetica, sans-serif"><rect x="65" y="70" width="200" height="65" rx="10" fill="#edf2f6" stroke="#2676a8" stroke-width="2"/><text x="165.0" y="99.5" font-size="18" fill="#2676a8" text-anchor="middle" font-weight="bold">Lineage A</text><text x="165.0" y="122.5" font-size="14" fill="#25384b" text-anchor="middle" font-weight="normal">Module X</text><rect x="535" y="70" width="200" height="65" rx="10" fill="#edf2f6" stroke="#c66c35" stroke-width="2"/><text x="635.0" y="99.5" font-size="18" fill="#c66c35" text-anchor="middle" font-weight="bold">Lineage B</text><text x="635.0" y="122.5" font-size="14" fill="#25384b" text-anchor="middle" font-weight="normal">Module Y</text><line x1="200" y1="135" x2="335" y2="195" stroke="#546579" stroke-width="2.6" marker-end="url(#arrow)"/><line x1="600" y1="135" x2="465" y2="195" stroke="#546579" stroke-width="2.6" marker-end="url(#arrow)"/><rect x="280" y="199" width="240" height="65" rx="10" fill="#edf2f6" stroke="#8056a8" stroke-width="2"/><text x="400.0" y="228.5" font-size="18" fill="#8056a8" text-anchor="middle" font-weight="bold">Candidate hybrid</text><text x="400.0" y="251.5" font-size="14" fill="#25384b" text-anchor="middle" font-weight="normal">Modules X + Y</text><text x="400" y="295" font-size="16" fill="#25384b" text-anchor="middle" font-weight="normal">Test viability and new capability</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="354" viewBox="0 0 800 354" role="img" aria-labelledby="title desc">
+  <title id="title">Hybrid Innovation</title>
+  <desc id="desc">Group A specializes in module X and group B in module Y. One possible crossover combines their passing modules. After mutation, evaluate both tasks and let the offspring compete at fixed total capacity.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#546579"/>
+    </marker>
+  </defs>
+  <rect width="800" height="354" rx="12" fill="#fff"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#25384b">
+    <rect x="35" y="16" width="336" height="112" rx="10" fill="#f2f7fa" stroke="#2676a8" stroke-width="2"/>
+    <text x="203" y="43" font-size="20" font-weight="bold" fill="#2676a8">Group A specialist</text>
+    <rect x="51" y="56" width="144" height="53" rx="6" fill="#dcecf8" stroke="#2676a8" stroke-width="1.5"/>
+    <rect x="211" y="56" width="144" height="53" rx="6" fill="#fff" stroke="#8794a0" stroke-dasharray="5 3"/>
+    <text x="123" y="77" font-size="17" font-weight="bold">Module X</text>
+    <text x="123" y="98" font-size="15">Pass</text>
+    <text x="283" y="77" font-size="17" font-weight="bold">Module Y</text>
+    <text x="283" y="98" font-size="15">Fail</text>
+
+    <rect x="429" y="16" width="336" height="112" rx="10" fill="#fcf5ee" stroke="#c66c35" stroke-width="2"/>
+    <text x="597" y="43" font-size="20" font-weight="bold" fill="#9b4b22">Group B specialist</text>
+    <rect x="445" y="56" width="144" height="53" rx="6" fill="#fff" stroke="#8794a0" stroke-dasharray="5 3"/>
+    <rect x="605" y="56" width="144" height="53" rx="6" fill="#fae4d4" stroke="#c66c35" stroke-width="1.5"/>
+    <text x="517" y="77" font-size="17" font-weight="bold">Module X</text>
+    <text x="517" y="98" font-size="15">Fail</text>
+    <text x="677" y="77" font-size="17" font-weight="bold">Module Y</text>
+    <text x="677" y="98" font-size="15">Pass</text>
+
+    <path d="M123 109 V147 H310 V181" fill="none" stroke="#546579" stroke-width="2.4" marker-end="url(#arrow)"/>
+    <path d="M677 109 V147 H490 V181" fill="none" stroke="#546579" stroke-width="2.4" marker-end="url(#arrow)"/>
+    <text x="400" y="142" font-size="16" font-weight="bold">Crossover</text>
+    <rect x="218" y="185" width="364" height="106" rx="10" fill="#f5f1f9" stroke="#8056a8" stroke-width="2"/>
+    <text x="400" y="211" font-size="19" font-weight="bold" fill="#674488">Candidate before mutation</text>
+    <rect x="234" y="224" width="156" height="51" rx="6" fill="#dcecf8" stroke="#2676a8" stroke-width="1.5"/>
+    <rect x="410" y="224" width="156" height="51" rx="6" fill="#fae4d4" stroke="#c66c35" stroke-width="1.5"/>
+    <text x="312" y="245" font-size="17" font-weight="bold">X from A</text>
+    <text x="312" y="264" font-size="15">Pass</text>
+    <text x="488" y="245" font-size="17" font-weight="bold">Y from B</text>
+    <text x="488" y="264" font-size="15">Pass</text>
+    <line x1="400" y1="291" x2="400" y2="311" stroke="#546579" stroke-width="2.4" marker-end="url(#arrow)"/>
+    <text x="400" y="337" font-size="18" font-weight="bold">Mutate, test, and compete at fixed capacity N</text>
+  </g>
+</svg>
