@@ -1,1 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" role="img" aria-labelledby="title desc"><title id="title">Founder Events</title><desc id="desc">A small founder sample seeds an independent search trajectory while the parental lineage continues.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#546579"/></marker></defs><rect width="800" height="340" rx="12" fill="#ffffff"/><g font-family="Arial, Helvetica, sans-serif"><circle cx="87" cy="134.0" r="9" fill="#546579" stroke="white" stroke-width="1.4"/><circle cx="110" cy="134.0" r="9" fill="#546579" stroke="white" stroke-width="1.4"/><circle cx="133" cy="134.0" r="9" fill="#546579" stroke="white" stroke-width="1.4"/><circle cx="87" cy="157.0" r="9" fill="#546579" stroke="white" stroke-width="1.4"/><circle cx="110" cy="157.0" r="9" fill="#546579" stroke="white" stroke-width="1.4"/><circle cx="133" cy="157.0" r="9" fill="#546579" stroke="white" stroke-width="1.4"/><circle cx="87" cy="180.0" r="9" fill="#546579" stroke="white" stroke-width="1.4"/><circle cx="110" cy="180.0" r="9" fill="#546579" stroke="white" stroke-width="1.4"/><circle cx="133" cy="180.0" r="9" fill="#546579" stroke="white" stroke-width="1.4"/><text x="110" y="220" font-size="18" fill="#25384b" text-anchor="middle" font-weight="normal">Parent group</text><line x1="155" y1="144" x2="340" y2="85" stroke="#546579" stroke-width="2.6" marker-end="url(#arrow)"/><circle cx="362" cy="62.0" r="9" fill="#546579" stroke="white" stroke-width="1.4"/><circle cx="385" cy="62.0" r="9" fill="#546579" stroke="white" stroke-width="1.4"/><circle cx="408" cy="62.0" r="9" fill="#546579" stroke="white" stroke-width="1.4"/><circle cx="362" cy="85.0" r="9" fill="#546579" stroke="white" stroke-width="1.4"/><circle cx="385" cy="85.0" r="9" fill="#546579" stroke="white" stroke-width="1.4"/><circle cx="408" cy="85.0" r="9" fill="#546579" stroke="white" stroke-width="1.4"/><circle cx="362" cy="108.0" r="9" fill="#546579" stroke="white" stroke-width="1.4"/><circle cx="385" cy="108.0" r="9" fill="#546579" stroke="white" stroke-width="1.4"/><circle cx="408" cy="108.0" r="9" fill="#546579" stroke="white" stroke-width="1.4"/><text x="385" y="42" font-size="18" fill="#25384b" text-anchor="middle" font-weight="normal">Parent continues</text><line x1="155" y1="173" x2="330" y2="227" stroke="#546579" stroke-width="2.6" marker-end="url(#arrow)"/><circle cx="365" cy="227" r="13" fill="#c66c35" stroke="white" stroke-width="1.4"/><circle cx="394" cy="227" r="13" fill="#c66c35" stroke="white" stroke-width="1.4"/><text x="380" y="265" font-size="18" fill="#25384b" text-anchor="middle" font-weight="normal">Founder sample</text><line x1="420" y1="227" x2="580" y2="227" stroke="#546579" stroke-width="2.6" marker-end="url(#arrow)"/><circle cx="612" cy="204.0" r="9" fill="#c66c35" stroke="white" stroke-width="1.4"/><circle cx="635" cy="204.0" r="9" fill="#c66c35" stroke="white" stroke-width="1.4"/><circle cx="658" cy="204.0" r="9" fill="#c66c35" stroke="white" stroke-width="1.4"/><circle cx="612" cy="227.0" r="9" fill="#c66c35" stroke="white" stroke-width="1.4"/><circle cx="635" cy="227.0" r="9" fill="#c66c35" stroke="white" stroke-width="1.4"/><circle cx="658" cy="227.0" r="9" fill="#c66c35" stroke="white" stroke-width="1.4"/><circle cx="612" cy="250.0" r="9" fill="#c66c35" stroke="white" stroke-width="1.4"/><circle cx="635" cy="250.0" r="9" fill="#c66c35" stroke="white" stroke-width="1.4"/><circle cx="658" cy="250.0" r="9" fill="#c66c35" stroke="white" stroke-width="1.4"/><text x="635" y="170" font-size="18" fill="#25384b" text-anchor="middle" font-weight="normal">Expansion</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="800" height="340" viewBox="0 0 800 340" role="img" aria-labelledby="title desc">
+  <title id="title">Founder event under a fixed population budget</title>
+  <desc id="desc">An eight-individual donor retains four individuals in the parent group. Two founders sampled from the other four expand by copying to a descendant group of four. The two groups then evolve independently under the same objective.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#546579"/>
+    </marker>
+    <g id="type-a"><circle r="11" fill="#3778b3" stroke="#fff" stroke-width="1.5"/></g>
+    <g id="type-b"><path d="M0 -13L13 0L0 13L-13 0Z" fill="#c66c35" stroke="#fff" stroke-width="1.5"/></g>
+    <g id="type-c"><rect x="-10" y="-10" width="20" height="20" rx="2" fill="#4c956c" stroke="#fff" stroke-width="1.5"/></g>
+  </defs>
+  <rect width="800" height="340" rx="12" fill="#fff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#25384b">
+    <text x="100" y="54" text-anchor="middle" font-size="19" font-weight="bold">Donor</text>
+    <rect x="22" y="68" width="156" height="174" rx="10" fill="#f5f7fa" stroke="#aab5c1" stroke-width="1.5"/>
+    <text x="100" y="98" text-anchor="middle" font-size="18">N = 8</text>
+    <use xlink:href="#type-a" x="52" y="133"/><use xlink:href="#type-b" x="84" y="133"/>
+    <use xlink:href="#type-a" x="116" y="133"/><use xlink:href="#type-c" x="148" y="133"/>
+    <use xlink:href="#type-c" x="52" y="171"/><use xlink:href="#type-a" x="84" y="171"/>
+    <use xlink:href="#type-b" x="116" y="171"/><use xlink:href="#type-c" x="148" y="171"/>
+    <text x="100" y="217" text-anchor="middle" font-size="15">Existing variation</text>
+
+    <path d="M178 112L522 69" fill="none" stroke="#546579" stroke-width="2.4" marker-end="url(#arrow)"/>
+    <text x="345" y="67" font-size="17" text-anchor="middle">Retain 4</text>
+
+    <path d="M178 180L276 215" fill="none" stroke="#546579" stroke-width="2.4" marker-end="url(#arrow)"/>
+    <text x="220" y="165" font-size="16" text-anchor="middle">Sample 2</text>
+    <text x="220" y="182" font-size="14" text-anchor="middle">of other 4</text>
+
+    <rect x="282" y="181" width="142" height="94" rx="10" fill="#fff7ef" stroke="#d6a783" stroke-width="1.5"/>
+    <text x="353" y="205" text-anchor="middle" font-size="17" font-weight="bold">Founders (k = 2)</text>
+    <use xlink:href="#type-a" x="333" y="239"/><use xlink:href="#type-b" x="373" y="239"/>
+    <path d="M424 228L522 228" fill="none" stroke="#546579" stroke-width="2.4" marker-end="url(#arrow)"/>
+    <text x="474" y="211" font-size="16" text-anchor="middle">Copy</text>
+
+    <rect x="530" y="20" width="248" height="118" rx="10" fill="#eff5fb" stroke="#91abc4" stroke-width="1.5"/>
+    <text x="654" y="46" text-anchor="middle" font-size="19" font-weight="bold">Parent (N − C = 4)</text>
+    <use xlink:href="#type-a" x="594" y="84"/><use xlink:href="#type-b" x="634" y="84"/>
+    <use xlink:href="#type-c" x="674" y="84"/><use xlink:href="#type-c" x="714" y="84"/>
+    <text x="654" y="119" text-anchor="middle" font-size="16">Independent evolution</text>
+
+    <rect x="530" y="164" width="248" height="118" rx="10" fill="#fff7ef" stroke="#d6a783" stroke-width="1.5"/>
+    <text x="654" y="190" text-anchor="middle" font-size="19" font-weight="bold">Descendant (C = 4)</text>
+    <use xlink:href="#type-a" x="594" y="228"/><use xlink:href="#type-a" x="634" y="228"/>
+    <use xlink:href="#type-b" x="674" y="228"/><use xlink:href="#type-b" x="714" y="228"/>
+    <text x="654" y="263" text-anchor="middle" font-size="16">Independent evolution</text>
+
+    <path d="M530 300H778" stroke="#aab5c1" stroke-width="1.5"/>
+    <text x="654" y="323" font-size="18" font-weight="bold" text-anchor="middle">Total capacity: 4 + 4 = 8</text>
+  </g>
+</svg>

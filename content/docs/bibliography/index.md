@@ -83,6 +83,18 @@ Brideau, Nicholas J., Heather A. Flores, Jun Wang, Shamoni Maheshwari, Xu Wang, 
 
 Matute, Daniel R., Ian A. Butler, David A. Turissini, and Jerry A. Coyne. 2010. [A test of the snowball theory for the rate of evolution of hybrid incompatibilities](https://doi.org/10.1126/science.1193440). *Science*, 329(5998), 1518–1521.
 
+### Mayr (1954) {#mayr-1954}
+
+Mayr, Ernst. 1954. [Change of genetic environment and evolution](https://www.blackwellpublishing.com/ridley/classictexts/mayr.asp). In Julian Huxley, A. C. Hardy, and E. B. Ford (eds.), *Evolution as a Process*, pp. 157–180. Allen & Unwin, London. The opening example and concluding discussion (pp. 157, 177–180) of the supplied scan were consulted.
+
+### Barton and Charlesworth (1984) {#barton-charlesworth-1984}
+
+Barton, N. H., and B. Charlesworth. 1984. [Genetic revolutions, founder effects, and speciation](https://doi.org/10.1146/annurev.es.15.110184.001025). *Annual Review of Ecology and Systematics*, 15, 133–164. The introduction, founder-effect models, geographical evidence, and conclusions were consulted.
+
+### Rundle et al. (1998) {#rundle-et-al-1998}
+
+Rundle, Howard D., Arne Ø. Mooers, and Michael C. Whitlock. 1998. [Single founder-flush events and the evolution of reproductive isolation](https://doi.org/10.1111/j.1558-5646.1998.tb02263.x). *Evolution*, 52(6), 1850–1855.
+
 ## Candidate Reading
 
 These are initial literature leads drawn from the earlier book's bibliography. The original publications have yet to be reviewed for this catalog. During chapter refinement, confirm bibliographic details, add DOI or publisher links, and cite only claims supported by the material actually inspected.
@@ -98,6 +110,6 @@ These are initial literature leads drawn from the earlier book's bibliography. T
 ## Additional Reading to Find
 
 - Field tests of long-term maintenance by negative frequency-dependent selection.
-- Founder effects and evidence for founder-event speciation.
+- Field evidence isolating the causal contribution of founder bottlenecks to speciation.
 - Niche construction and ecological inheritance.
 - Related evolutionary computation methods, including island models, niching, quality diversity, and open-ended evolution.
