@@ -119,6 +119,18 @@ Rosenzweig, R. Frank, R. R. Sharp, David S. Treves, and Julian Adams. 1994. [Mic
 
 San Roman, Magdalena, and Andreas Wagner. 2018. [An enormous potential for niche construction through bacterial cross-feeding in a homogeneous environment](https://doi.org/10.1371/journal.pcbi.1006340). *PLoS Computational Biology*, 14(7), e1006340.
 
+### Wellborn and Langerhans (2015) {#wellborn-langerhans-2015}
+
+Wellborn, Gary A., and R. Brian Langerhans. 2015. [Ecological opportunity and the adaptive diversification of lineages](https://doi.org/10.1002/ece3.1347). *Ecology and Evolution*, 5(1), 176–195.
+
+### Moen and Morlon (2014) {#moen-morlon-2014}
+
+Moen, Daniel, and Hélène Morlon. 2014. [Why does diversification slow down?](https://doi.org/10.1016/j.tree.2014.01.010). *Trends in Ecology & Evolution*, 29(4), 190–197. The supplied corrected proof (pp. 1–8) was consulted.
+
+### Loeuille and Loreau (2005) {#loeuille-loreau-2005}
+
+Loeuille, Nicolas, and Michel Loreau. 2005. [Evolutionary emergence of size-structured food webs](https://doi.org/10.1073/pnas.0408424102). *Proceedings of the National Academy of Sciences*, 102(16), 5761–5766.
+
 ## Candidate Reading
 
 These are initial literature leads drawn from the earlier book's bibliography. The original publications have yet to be reviewed for this catalog. During chapter refinement, confirm bibliographic details, add DOI or publisher links, and cite only claims supported by the material actually inspected.
@@ -126,8 +138,6 @@ These are initial literature leads drawn from the earlier book's bibliography. T
 - Butlin and Smadja (2018). Review of coupling, reinforcement, and speciation. *American Naturalist*, 191, 155–172.
 - Doebeli and Dieckmann (2005). Adaptive dynamics and speciation. *Journal of Evolutionary Biology*, 18, 1194–1200.
 - Losos et al. (1998). Study of replicated adaptive radiations of island lizards. *Science*, 279, 2115–2118.
-- Moen and Morlon (2014). Review of slowing diversification. *Trends in Ecology & Evolution*, 29, 190–197.
-- Wellborn and Langerhans (2015). Ecological opportunity and diversification. *Ecology and Evolution*, 5, 176–195.
 
 ## Additional Reading to Find
 

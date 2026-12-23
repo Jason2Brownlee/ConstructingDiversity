@@ -1,1 +1,63 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" role="img" aria-labelledby="title desc"><title id="title">Adaptive Radiation</title><desc id="desc">Repeated differentiation can produce branching lineage histories; some branches terminate and others diversify again.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#546579"/></marker></defs><rect width="800" height="340" rx="12" fill="#ffffff"/><g font-family="Arial, Helvetica, sans-serif"><text x="100" y="50" font-size="16" fill="#25384b" text-anchor="middle" font-weight="normal">Ancestor</text><text x="322" y="50" font-size="16" fill="#25384b" text-anchor="middle" font-weight="normal">First diversification</text><text x="625" y="50" font-size="16" fill="#25384b" text-anchor="middle" font-weight="normal">Later diversification</text><circle cx="100" cy="170" r="13" fill="#546579" stroke="white" stroke-width="1.4"/><line x1="115" y1="170" x2="307" y2="90" stroke="#2676a8" stroke-width="2.6"/><circle cx="322" cy="90" r="12" fill="#2676a8" stroke="white" stroke-width="1.4"/><line x1="115" y1="170" x2="307" y2="170" stroke="#c66c35" stroke-width="2.6"/><circle cx="322" cy="170" r="12" fill="#c66c35" stroke="white" stroke-width="1.4"/><line x1="115" y1="170" x2="307" y2="250" stroke="#3b8c69" stroke-width="2.6"/><circle cx="322" cy="250" r="12" fill="#3b8c69" stroke="white" stroke-width="1.4"/><line x1="334" y1="90" x2="615" y2="63" stroke="#2676a8" stroke-width="2.6"/><circle cx="625" cy="63" r="10" fill="#2676a8" stroke="white" stroke-width="1.4"/><line x1="334" y1="90" x2="615" y2="116" stroke="#2676a8" stroke-width="2.6"/><circle cx="625" cy="116" r="10" fill="#2676a8" stroke="white" stroke-width="1.4"/><line x1="334" y1="170" x2="615" y2="170" stroke="#c66c35" stroke-width="2.6"/><circle cx="625" cy="170" r="10" fill="#c66c35" stroke="white" stroke-width="1.4"/><line x1="334" y1="250" x2="615" y2="220" stroke="#3b8c69" stroke-width="2.6"/><circle cx="625" cy="220" r="10" fill="#3b8c69" stroke="white" stroke-width="1.4"/><line x1="334" y1="250" x2="615" y2="278" stroke="#3b8c69" stroke-width="2.6"/><circle cx="625" cy="278" r="10" fill="#3b8c69" stroke="white" stroke-width="1.4"/><line x1="635" y1="170" x2="709" y2="170" stroke="#546579" stroke-width="2.6" stroke-dasharray="7 6"/><text x="740" y="175" font-size="25" fill="#b84e4e" text-anchor="middle" font-weight="normal">×</text><text x="400" y="315" font-size="15" fill="#25384b" text-anchor="middle" font-weight="normal">Time advances from left to right</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="334" viewBox="0 0 800 334" role="img" aria-labelledby="title desc">
+  <title id="title">Recursive trophic diversification</title>
+  <desc id="desc">Initially, size 1 consumes the external resource. A mutant size 2 can consume size 1, and a later mutant size 3 can consume size 2. The external supply is unchanged. Arrows indicate feeding flux from stock to consumer, not ancestry.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#546579"/>
+    </marker>
+  </defs>
+  <rect width="800" height="334" fill="#fff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#25384b" text-anchor="middle">
+    <g fill="#fff" stroke="#cbd5e1" stroke-width="1.2">
+      <rect x="12" y="12" width="248" height="278" rx="8"/>
+      <rect x="276" y="12" width="248" height="278" rx="8"/>
+      <rect x="540" y="12" width="248" height="278" rx="8"/>
+    </g>
+    <g font-size="17" font-weight="bold">
+      <text x="136" y="37">Initial population</text>
+      <text x="400" y="37">First new role</text>
+      <text x="664" y="37">Second new role</text>
+    </g>
+    <g fill="#edf1f5" stroke="#546579">
+      <rect x="53" y="238" width="166" height="36" rx="6"/>
+      <rect x="317" y="238" width="166" height="36" rx="6"/>
+      <rect x="581" y="238" width="166" height="36" rx="6"/>
+    </g>
+    <g font-size="15">
+      <text x="136" y="261">External supply (R)</text>
+      <text x="400" y="261">External supply (R)</text>
+      <text x="664" y="261">External supply (R)</text>
+    </g>
+    <g fill="#e3f2fc" stroke="#2676a8" stroke-width="1.5">
+      <rect x="73" y="171" width="126" height="36" rx="6"/>
+      <rect x="337" y="171" width="126" height="36" rx="6"/>
+      <rect x="601" y="171" width="126" height="36" rx="6"/>
+    </g>
+    <g font-size="16">
+      <text x="136" y="194">Size 1</text>
+      <text x="400" y="194">Size 1</text>
+      <text x="664" y="194">Size 1</text>
+    </g>
+    <g fill="#fff0e6" stroke="#c66c35" stroke-width="1.5">
+      <rect x="337" y="104" width="126" height="36" rx="6"/>
+      <rect x="601" y="104" width="126" height="36" rx="6"/>
+    </g>
+    <g font-size="16">
+      <text x="400" y="127">Size 2</text>
+      <text x="664" y="127">Size 2</text>
+    </g>
+    <rect x="601" y="48" width="126" height="27" rx="6" fill="#e4f3eb" stroke="#3b8c69" stroke-width="1.5"/>
+    <text x="664" y="67" font-size="16">Size 3</text>
+    <g stroke="#546579" stroke-width="2" fill="none" marker-end="url(#arrow)">
+      <path d="M136 238V210"/>
+      <path d="M400 238V210"/>
+      <path d="M664 238V210"/>
+      <path d="M400 171V143"/>
+      <path d="M664 171V143"/>
+      <path d="M664 104V78"/>
+      <path d="M22 311H68"/>
+    </g>
+    <text x="79" y="316" font-size="15" text-anchor="start">Resource or prey biomass transferred to consumer</text>
+    <text x="779" y="316" font-size="15" text-anchor="end">Time advances →</text>
+  </g>
+</svg>
