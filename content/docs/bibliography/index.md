@@ -107,6 +107,18 @@ Schumer, Molly, Gil G. Rosenthal, and Peter Andolfatto. 2014. [How common is hom
 
 Lamichhaney, Sangeet, Fan Han, Matthew T. Webster, Leif Andersson, B. Rosemary Grant, and Peter R. Grant. 2018. [Rapid hybrid speciation in Darwin's finches](https://doi.org/10.1126/science.aao4593). *Science*, 359(6372), 224–228. The supplied first-release version (November 23, 2017), pp. 1–3, was consulted.
 
+### Odling-Smee et al. (2003) {#odling-smee-et-al-2003}
+
+Odling-Smee, F. John, Kevin N. Laland, and Marcus W. Feldman. 2003. [*Niche Construction: The Neglected Process in Evolution*](https://press.princeton.edu/books/paperback/9780691044378/niche-construction). Princeton University Press, Princeton, New Jersey. Monographs in Population Biology, 37. Sections 1.1.3 (pp. 13–15) and 2.2.3 (pp. 41–43) consulted.
+
+### Rosenzweig et al. (1994) {#rosenzweig-et-al-1994}
+
+Rosenzweig, R. Frank, R. R. Sharp, David S. Treves, and Julian Adams. 1994. [Microbial evolution in a simple unstructured environment: Genetic differentiation in *Escherichia coli*](https://doi.org/10.1093/genetics/137.4.903). *Genetics*, 137(4), 903–917.
+
+### San Roman and Wagner (2018) {#san-roman-wagner-2018}
+
+San Roman, Magdalena, and Andreas Wagner. 2018. [An enormous potential for niche construction through bacterial cross-feeding in a homogeneous environment](https://doi.org/10.1371/journal.pcbi.1006340). *PLoS Computational Biology*, 14(7), e1006340.
+
 ## Candidate Reading
 
 These are initial literature leads drawn from the earlier book's bibliography. The original publications have yet to be reviewed for this catalog. During chapter refinement, confirm bibliographic details, add DOI or publisher links, and cite only claims supported by the material actually inspected.
@@ -121,5 +133,4 @@ These are initial literature leads drawn from the earlier book's bibliography. T
 
 - Field tests of long-term maintenance by negative frequency-dependent selection.
 - Field evidence isolating the causal contribution of founder bottlenecks to speciation.
-- Niche construction and ecological inheritance.
 - Related evolutionary computation methods, including island models, niching, quality diversity, and open-ended evolution.

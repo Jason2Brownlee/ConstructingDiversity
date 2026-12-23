@@ -1,1 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" role="img" aria-labelledby="title desc"><title id="title">Niche Construction</title><desc id="desc">Transformations can create a chain of new resource dependencies, with each arrow contingent on viable production and consumption.</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#546579"/></marker></defs><rect width="800" height="340" rx="12" fill="#ffffff"/><g font-family="Arial, Helvetica, sans-serif"><rect x="36" y="55" width="180" height="54" rx="10" fill="#edf2f6" stroke="#2676a8" stroke-width="2"/><text x="126.0" y="87.0" font-size="18" fill="#2676a8" text-anchor="middle" font-weight="bold">Resource A</text><rect x="290" y="55" width="180" height="54" rx="10" fill="#edf2f6" stroke="#c66c35" stroke-width="2"/><text x="380.0" y="87.0" font-size="18" fill="#c66c35" text-anchor="middle" font-weight="bold">Resource B</text><rect x="544" y="55" width="180" height="54" rx="10" fill="#edf2f6" stroke="#3b8c69" stroke-width="2"/><text x="634.0" y="87.0" font-size="18" fill="#3b8c69" text-anchor="middle" font-weight="bold">Resource C</text><line x1="126" y1="109" x2="126" y2="166" stroke="#2676a8" stroke-width="2.6" marker-end="url(#arrow)"/><rect x="36" y="169" width="180" height="58" rx="10" fill="#edf2f6" stroke="#2676a8" stroke-width="2"/><text x="126.0" y="203.0" font-size="18" fill="#2676a8" text-anchor="middle" font-weight="bold">Type A</text><line x1="380" y1="109" x2="380" y2="166" stroke="#c66c35" stroke-width="2.6" marker-end="url(#arrow)"/><rect x="290" y="169" width="180" height="58" rx="10" fill="#edf2f6" stroke="#c66c35" stroke-width="2"/><text x="380.0" y="203.0" font-size="18" fill="#c66c35" text-anchor="middle" font-weight="bold">Type B</text><line x1="634" y1="109" x2="634" y2="166" stroke="#3b8c69" stroke-width="2.6" marker-end="url(#arrow)"/><rect x="544" y="169" width="180" height="58" rx="10" fill="#edf2f6" stroke="#3b8c69" stroke-width="2"/><text x="634.0" y="203.0" font-size="18" fill="#3b8c69" text-anchor="middle" font-weight="bold">Type C</text><path d="M216 198 C266 198 261 82 290 82" stroke="#546579" stroke-width="3" fill="none" marker-end="url(#arrow)"/><path d="M470 198 C520 198 515 82 544 82" stroke="#546579" stroke-width="3" fill="none" marker-end="url(#arrow)"/><text x="400" y="278" font-size="17" fill="#25384b" text-anchor="middle" font-weight="normal">Byproducts become available inputs</text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" role="img" aria-labelledby="title desc">
+  <title id="title">Niche Construction</title>
+  <desc id="desc">External supply replenishes resource 0. A fast-processing type consuming three units of resource 0 retains half as gain and releases half to resource 1 in the next generation. A second fast-processing type can create resource 2 in the same way. A third type consumes resource 2. Unconsumed stocks decay; all types compete for the same slots according to retained gain.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#546579"/>
+    </marker>
+  </defs>
+  <rect width="800" height="340" rx="12" fill="#fff"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#25384b">
+    <text x="126" y="25" font-size="17" font-weight="bold">External supply</text>
+    <text x="400" y="25" font-size="17">Constructed stock</text>
+    <text x="674" y="25" font-size="17">Constructed stock</text>
+    <line x1="126" y1="31" x2="126" y2="45" stroke="#546579" stroke-width="2.3" marker-end="url(#arrow)"/>
+
+    <rect x="22" y="48" width="208" height="56" rx="8" fill="#f2f7fa" stroke="#2676a8" stroke-width="2"/>
+    <rect x="296" y="48" width="208" height="56" rx="8" fill="#fcf5ee" stroke="#c66c35" stroke-width="2"/>
+    <rect x="570" y="48" width="208" height="56" rx="8" fill="#edf6ef" stroke="#3b8c69" stroke-width="2"/>
+    <text x="126" y="81" font-size="20" font-weight="bold">Resource 0</text>
+    <text x="400" y="81" font-size="20" font-weight="bold">Resource 1</text>
+    <text x="674" y="81" font-size="20" font-weight="bold">Resource 2</text>
+    <g fill="none" stroke="#546579" stroke-width="2.4" marker-end="url(#arrow)">
+      <path d="M126 104 V158"/>
+      <path d="M400 104 V158"/>
+      <path d="M674 104 V158"/>
+      <path d="M230 201 H263 V76 H292"/>
+      <path d="M504 201 H537 V76 H566"/>
+    </g>
+    <g font-size="16">
+      <text x="109" y="135" text-anchor="end">Consume</text>
+      <text x="383" y="135" text-anchor="end">Consume</text>
+      <text x="657" y="135" text-anchor="end">Consume</text>
+    </g>
+
+    <rect x="22" y="162" width="208" height="104" rx="8" fill="#dcecf8" stroke="#2676a8" stroke-width="2"/>
+    <rect x="296" y="162" width="208" height="104" rx="8" fill="#fae4d4" stroke="#c66c35" stroke-width="2"/>
+    <rect x="570" y="162" width="208" height="104" rx="8" fill="#dfeee5" stroke="#3b8c69" stroke-width="2"/>
+    <g font-size="18" font-weight="bold">
+      <text x="126" y="188">Fast type (0, 1)</text>
+      <text x="400" y="188">Fast type (1, 2)</text>
+      <text x="674" y="188">Efficient type (2)</text>
+    </g>
+    <g font-size="16">
+      <text x="126" y="211">Up to 3 units in</text>
+      <text x="126" y="232">50% retained gain</text>
+      <text x="126" y="252">50% released to 1</text>
+      <text x="400" y="211">Up to 3 units in</text>
+      <text x="400" y="232">50% retained gain</text>
+      <text x="400" y="252">50% released to 2</text>
+      <text x="674" y="211">Up to 1 unit in</text>
+      <text x="674" y="232">100% retained gain</text>
+      <text x="674" y="252">No byproduct</text>
+    </g>
+    <text x="400" y="292" font-size="17">Byproducts enter stocks for the next generation; unused stocks decay.</text>
+    <text x="400" y="319" font-size="18" font-weight="bold">Retained gain determines reproduction at fixed capacity N.</text>
+  </g>
+</svg>
