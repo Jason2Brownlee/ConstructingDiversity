@@ -59,5 +59,5 @@ The reading leads are suggestions. The bibliography gives initial publication de
 
 ### Bibliography and final consistency
 
-> Use the current ZIP. Check bibliography entries against chapter citations and supplied evidence. Make citations and bibliography entries consistent, retaining a separate list of unreviewed reading leads. Check chapter and figure numbering, SVG links, Hugo relref targets, terminology, heading order, and US English. Keep this a mechanical and editorial pass; flag scientific uncertainties instead of rewriting the science. If Hugo and the theme are available, build and inspect the generated site. Return a ZIP of changed files and note any unresolved issues.
+> Use the current ZIP. Check bibliography entries against chapter citations and supplied evidence. Make citations and bibliography entries consistent, remove "Candidate Reading" and any unused refs. Check chapter and figure numbering, SVG links, Hugo relref targets, terminology, heading order, and US English. Keep this a mechanical and editorial pass; flag scientific uncertainties instead of rewriting the science. If Hugo and the theme are available, build and inspect the generated site. Return a ZIP of changed files and note any unresolved issues.
 

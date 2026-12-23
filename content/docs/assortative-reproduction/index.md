@@ -94,4 +94,4 @@ Define success as persistence with a mean realized-to-random AA–BB pairing rat
 - [Otto et al. (2008)]({{< relref "/docs/bibliography#otto-servedio-nuismer-2008" >}}) — conditions for the evolution of assortative mating.
 - [Schneider and Bürger (2006)]({{< relref "/docs/bibliography#schneider-burger-2006" >}}) — the costs of choosiness and competition-driven divergence.
 
-See the [bibliography]({{< relref "/docs/bibliography" >}}) for publication details. Butlin and Smadja (2018) remains an unreviewed reading lead.
+See the [bibliography]({{< relref "/docs/bibliography" >}}) for publication details.

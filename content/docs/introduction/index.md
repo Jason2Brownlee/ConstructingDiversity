@@ -15,11 +15,11 @@ A population that discovers several viable ways of functioning is interesting. A
 
 I use the term *architecture* to mean an organization of individuals, environments, interactions, and reproduction rules. An architecture describes the conditions under which evolution operates rather than prescribing the particular solutions it should discover.
 
-## Three problems
+## Three Problems
 
 I distinguish three problems that I think are worth investigating separately: generating diversity, maintaining diversity, and constructing diversity.
 
-### Generating diversity
+### Generating Diversity
 
 How does an initially uniform or nearly uniform population give rise to distinct viable types?
 
@@ -29,7 +29,7 @@ Imagine a population of evolving resource consumers. Selection might initially f
 
 An experiment should distinguish diversity generated through evolution from differences imposed through initialization, predefined groups, or externally assigned objectives.
 
-### Maintaining diversity
+### Maintaining Diversity
 
 What allows distinct viable types to persist together after they have arisen?
 
@@ -39,7 +39,7 @@ The resource specialists in the example might coexist if each draws on a limited
 
 Maintenance requires us to look beyond the number of types observed at a particular time. Can uncommon types recover? Do distinct functions persist across generations? Does coexistence depend on an imposed partition or continued intervention by the programmer? Mechanisms that maintain existing diversity need not generate new diversity.
 
-### Constructing diversity
+### Constructing Diversity
 
 How can existing types create opportunities for further types?
 
@@ -51,11 +51,11 @@ Construction does not imply that the representation or its physical rules must t
 
 The stronger hypothesis that interests me is whether this process can recur: can the diversity constructed by one evolutionary change contribute to the construction of further diversity?
 
-## How to use this catalog
+## How to Use This Catalog
 
 The catalog is not a taxonomy of biological speciation. It includes processes that contribute to divergence, reproductive separation, coexistence, and ecological diversification. These processes overlap in nature and need not correspond to distinct computational mechanisms.
 
-I use *type* to refer to individuals sharing a specified functional or inherited characteristic. Each architecture defines what constitutes a lineage for its own purposes, such as a group connected by descent. Neither a cluster of solutions nor an asexual lineage is necessarily equivalent to a biological species.
+I use *type* to refer to individuals sharing a specified functional or inherited characteristic. Where an architecture tracks lineages, it defines them operationally, such as groups connected by descent. Neither a cluster of solutions nor an asexual lineage is necessarily equivalent to a biological species.
 
 The chapters offer several starting points:
 

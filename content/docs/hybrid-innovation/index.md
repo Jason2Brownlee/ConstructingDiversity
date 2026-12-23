@@ -33,7 +33,7 @@ This representation assumes transportable modules and compatible interfaces. It 
 
 Figure 9.1 illustrates one successful module combination at contact.
 
-![Two specialists exchange whole modules to produce an offspring that passes both component tasks and competes in a shared population.](fig-09-01.svg)
+![Two specialists combine passing modules in a candidate before mutation; the candidate is then mutated, tested, and enters a shared population.](fig-09-01.svg)
 
 *Figure 9.1.* Module crossover can assemble a compound capability. To demonstrate the compound capability, the offspring must still pass both tests after mutation; it competes at fixed capacity. Schematic.
 

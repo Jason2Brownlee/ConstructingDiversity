@@ -11,7 +11,7 @@ Reward alternative ways of exploiting resources and limit the reproductive payof
 
 Ecological specialization occurs when individuals become better adapted to particular resources or conditions. Divergent selection favors different inherited traits in different environments. A fitness trade-off occurs when a trait that increases reproductive success in one environment reduces it in another.
 
-Ecological speciation occurs when such selection also causes barriers to gene flow (the exchange of inherited variants between populations). Adaptation can reduce gene flow if individuals mate where they feed or if immigrants and hybrids perform poorly in their new environment. This process does not require complete geographic separation ([Nosil (2012)]({{< relref "/docs/bibliography#nosil-2012" >}}), pp. 6–9).
+Ecological speciation occurs when such selection also causes barriers to gene flow (the exchange of inherited variants between populations). Adaptation can reduce gene flow if individuals mate where they feed or if immigrants and hybrids perform poorly in their new environment. As [Nosil (2012)]({{< relref "/docs/bibliography#nosil-2012" >}}) explains, this process does not require complete geographic separation (pp. 6–9).
 
 An example is the apple maggot fly, *Rhagoletis pomonella*. In North America, a population associated with introduced apples arose from flies using native hawthorn in the mid-1800s. The favored apples ripen earlier than hawthorn fruit, exposing developing flies to different seasonal conditions.
 
@@ -19,7 +19,7 @@ An example is the apple maggot fly, *Rhagoletis pomonella*. In North America, a 
 
 [Filchak et al. (2000)]({{< relref "/docs/bibliography#filchak-roethele-feder-2000" >}}) tested how seasonal conditions affect survival during diapause (a period of suspended development). They exposed hawthorn-origin flies to different prewinter temperatures and winter durations. Genetic variants favored under cooler, hawthorn-like conditions could be disadvantaged under warmer, apple-like conditions (pp. 740–741, Figs. 2–3). These trade-offs could help maintain genetic differentiation despite exchange.
 
-The authors did not establish whether the measured genetic markers or linked genes caused the differences. The host races remained partially isolated, and earlier geographic separation may have supplied genetic variation ([Nosil (2012)]({{< relref "/docs/bibliography#nosil-2012" >}}), p. 155). The example supports divergent selection and partial isolation, not completed speciation.
+The authors did not establish whether the measured genetic markers or linked genes caused the differences. The host races remained partially isolated, and earlier geographic separation may have supplied genetic variation, as discussed by [Nosil (2012)]({{< relref "/docs/bibliography#nosil-2012" >}}) (p. 155). The example supports divergent selection and partial isolation, not completed speciation.
 
 ## Computational Abstraction
 
