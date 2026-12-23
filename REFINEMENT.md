@@ -51,7 +51,7 @@ The reading leads are suggestions. The bibliography gives initial publication de
 
 ### Introduction (first or after the models)
 
-> Use the current ZIP. Read REFINEMENT.md and chapter 1, then skim chapter titles and architecture hooks. Refine the introduction to articulate my motivation, the distinction between generating, maintaining, and constructing diversity, and how to use the catalog. Write in my first-person voice and US English. Aim for 400–600 words. Do not overclaim. Return only the changed chapter in an update ZIP.
+> Use the current ZIP. Read REFINEMENT.md and chapter 1, then skim chapter titles and architecture hooks. Refine the introduction to articulate my motivation, the distinction between generating, maintaining, and constructing diversity, and how to use the catalog. Write in US English. Aim for 1000 words. Do not overclaim. Return only the changed chapter in an update ZIP.
 
 ### Research Directions (after the models)
 
