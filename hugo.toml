@@ -1,4 +1,4 @@
-baseURL = 'https://example.org/'
+baseURL = 'https://jasonbrownlee.me/ConstructingDiversity'
 languageCode = 'en-us'
 title = 'Constructing Diversity'
 theme = 'hugo-book'
@@ -8,3 +8,8 @@ BookSection = 'docs'
 BookTheme = 'auto'
 BookToC = true
 BookSearch = true
+
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
