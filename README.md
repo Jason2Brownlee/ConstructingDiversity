@@ -8,6 +8,8 @@ A catalog of abstract computational models inspired by biological speciation, in
 
 Each model describes a biological mechanism, a computational abstraction, a procedure, and potential research directions. The central question is whether existing diversity can create opportunities for further diversity.
 
+Read: <https://jasonbrownlee.me/ConstructingDiversity/>
+
 ## Getting Started
 
 Requires Hugo Extended, Git, Make, and zip.
