@@ -131,6 +131,18 @@ Moen, Daniel, and Hélène Morlon. 2014. [Why does diversification slow down?](h
 
 Loeuille, Nicolas, and Michel Loreau. 2005. [Evolutionary emergence of size-structured food webs](https://doi.org/10.1073/pnas.0408424102). *Proceedings of the National Academy of Sciences*, 102(16), 5761–5766.
 
+### Goldberg and Richardson (1987) {#goldberg-richardson-1987}
+
+Goldberg, David E., and Jon Richardson. 1987. [Genetic algorithms with sharing for multimodal function optimization](https://gpbib.cs.ucl.ac.uk/icga/icga1987-ocr.pdf#page=49). In *Proceedings of the Second International Conference on Genetic Algorithms*, pp. 41–49. The abstract and sharing-function formulation (pp. 41, 45) were consulted for the research directions.
+
+### Mouret and Clune (2015) {#mouret-clune-2015}
+
+Mouret, Jean-Baptiste, and Jeff Clune. 2015. [Illuminating search spaces by mapping elites](https://doi.org/10.48550/arXiv.1504.04909). arXiv:1504.04909. Preprint. The abstract and introduction were consulted for the description of MAP-Elites.
+
+### Dolson and Ofria (2021) {#dolson-ofria-2021}
+
+Dolson, Emily, and Charles Ofria. 2021. [Digital evolution for ecology research: A review](https://doi.org/10.3389/fevo.2021.750779). *Frontiers in Ecology and Evolution*, 9, 750779. Sections 2.13 and 3.2 were consulted for precedents in evolutionary computation and digital cross-feeding communities.
+
 ## Candidate Reading
 
 These are initial literature leads drawn from the earlier book's bibliography. The original publications have yet to be reviewed for this catalog. During chapter refinement, confirm bibliographic details, add DOI or publisher links, and cite only claims supported by the material actually inspected.
